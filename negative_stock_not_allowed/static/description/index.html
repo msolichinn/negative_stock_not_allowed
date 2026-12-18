@@ -1,0 +1,97 @@
+<section class="container">
+    <div class="row">
+        <div class="col-lg-10 offset-lg-1 text-center" style="padding-top: 48px; padding-bottom: 24px;">
+            <h1 style="font-size: 40px; font-weight: 700; color: #12372A;">Your stock stops at zero</h1>
+            <p style="font-size: 18px; margin-top: 16px; color: #3F4A45;">
+                By default, Odoo lets you deliver products you do not have and leaves a negative quantity on hand.
+                Tick a location, and the operation is refused instead. You see exactly what is missing.
+            </p>
+        </div>
+        <div class="col-lg-10 offset-lg-1 text-center" style="padding-bottom: 48px;">
+            <img class="img img-fluid border rounded" src="blocked_delivery.png" alt="Delivery refused with the list of the products that are missing"/>
+            <p class="text-muted" style="margin-top: 12px;">Every missing product is listed at once, with its location and lot.</p>
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <div class="row" style="padding-top: 8px; padding-bottom: 48px;">
+        <div class="col-lg-10 offset-lg-1">
+            <h2 style="font-size: 28px; font-weight: 700; color: #12372A;">One checkbox on each location</h2>
+            <p style="font-size: 16px; margin-top: 12px; margin-bottom: 20px; color: #3F4A45;">
+                Go to <b>Inventory &gt; Configuration &gt; Locations</b>, open a location and tick <b>Negative Stock Not Allowed</b>.
+                Locations you do not tick keep working as before.
+            </p>
+            <img class="img img-fluid border rounded" src="location_form.png" alt="Negative Stock Not Allowed option on a location"/>
+            <p style="font-size: 16px; margin-top: 32px; margin-bottom: 20px; color: #3F4A45;">
+                Sub-locations follow their parent, and you can then untick the ones that need more flexibility.
+                The list shows where negative stock is refused, and lets you change several locations at once.
+            </p>
+            <img class="img img-fluid border rounded" src="location_list.png" alt="List of locations with the Negative Stock Not Allowed column"/>
+        </div>
+    </div>
+</section>
+
+<section class="container bg-light rounded">
+    <div class="row" style="padding-top: 40px; padding-bottom: 32px; padding-left: 24px; padding-right: 24px;">
+        <div class="col-12">
+            <h2 style="font-size: 28px; font-weight: 700; color: #12372A; margin-bottom: 24px;">What is checked</h2>
+        </div>
+        <div class="col-md-6">
+            <ul style="font-size: 16px; padding-left: 20px;">
+                <li style="margin-bottom: 10px;">Deliveries and internal transfers</li>
+                <li style="margin-bottom: 10px;">Components used in manufacturing orders</li>
+                <li style="margin-bottom: 10px;">Scrapped products</li>
+            </ul>
+        </div>
+        <div class="col-md-6">
+            <ul style="font-size: 16px; padding-left: 20px;">
+                <li style="margin-bottom: 10px;">Inventory counts below zero</li>
+                <li style="margin-bottom: 10px;">Changes made to transfers that are already done</li>
+                <li style="margin-bottom: 10px;">Each lot, serial number, package and owner separately</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <div class="row" style="padding-top: 48px; padding-bottom: 8px;">
+        <div class="col-lg-10 offset-lg-1">
+            <h2 style="font-size: 28px; font-weight: 700; color: #12372A;">Two users, one last unit</h2>
+            <p style="font-size: 16px; margin-top: 12px; color: #3F4A45;">
+                When several people validate deliveries for the same product at the same moment, only the stock that really
+                exists can leave. If there is enough for one delivery, one goes through and the others are refused.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <div class="row" style="padding-top: 32px; padding-bottom: 48px;">
+        <div class="col-lg-10 offset-lg-1">
+            <h2 style="font-size: 28px; font-weight: 700; color: #12372A;">Start from a clean inventory</h2>
+            <p style="font-size: 16px; margin-top: 12px; margin-bottom: 20px; color: #3F4A45;">
+                Open <b>Inventory &gt; Reporting &gt; Negative Stock</b> to see what is already below zero, and the moves that led there.
+                You can receive and count these products as usual. In the locations you tick, they just cannot go any lower.
+            </p>
+            <img class="img img-fluid border rounded" src="negative_stock_report.png" alt="List of the products with a negative quantity on hand"/>
+        </div>
+    </div>
+</section>
+
+<section class="container bg-light rounded">
+    <div class="row" style="padding-top: 40px; padding-bottom: 32px; padding-left: 24px; padding-right: 24px;">
+        <div class="col-12">
+            <h2 style="font-size: 28px; font-weight: 700; color: #12372A; margin-bottom: 24px;">Good to know</h2>
+            <ul style="font-size: 16px; padding-left: 20px;">
+                <li style="margin-bottom: 10px;"><b>After installation:</b> nothing is blocked until you tick a location, so you can finish your stock count first.</li>
+                <li style="margin-bottom: 10px;"><b>Locations menu:</b> Odoo shows it when <b>Storage Locations</b> is enabled in the Inventory settings.</li>
+                <li style="margin-bottom: 10px;"><b>Point of Sale:</b> Odoo completes the sale even when its delivery is refused. The stock does not become negative, and the delivery stays open until there is enough stock. The app does not stop the cashier.</li>
+                <li style="margin-bottom: 10px;"><b>Sales orders:</b> the check happens when products move, not when the order is confirmed.</li>
+                <li style="margin-bottom: 10px;"><b>Compatibility:</b> developed and tested on Odoo 19 Community. Only the Inventory app is required.</li>
+                <li style="margin-bottom: 10px;"><b>Languages:</b> English and Indonesian.</li>
+                <li style="margin-bottom: 10px;"><b>Data:</b> the app does not collect or send any data.</li>
+            </ul>
+        </div>
+    </div>
+</section>

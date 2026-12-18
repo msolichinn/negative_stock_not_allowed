@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="stock_location_view_form" model="ir.ui.view">
+        <field name="name">stock.location.form.inherit.negative.stock</field>
+        <field name="model">stock.location</field>
+        <field name="inherit_id" ref="stock.view_location_form"/>
+        <field name="arch" type="xml">
+            <group name="additional_info" position="inside">
+                <field name="negative_stock_not_allowed" invisible="usage not in ('view', 'internal', 'transit')"/>
+            </group>
+        </field>
+    </record>
+
+    <record id="stock_location_view_list" model="ir.ui.view">
+        <field name="name">stock.location.list.inherit.negative.stock</field>
+        <field name="model">stock.location</field>
+        <field name="inherit_id" ref="stock.view_location_tree2"/>
+        <field name="arch" type="xml">
+            <field name="is_empty" position="after">
+                <field name="negative_stock_not_allowed" optional="show" width="210px" invisible="usage not in ('view', 'internal', 'transit')"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="stock_location_view_search" model="ir.ui.view">
+        <field name="name">stock.location.search.inherit.negative.stock</field>
+        <field name="model">stock.location</field>
+        <field name="inherit_id" ref="stock.view_location_search"/>
+        <field name="arch" type="xml">
+            <filter name="empty_location" position="after">
+                <filter name="negative_stock_not_allowed" string="Negative Stock Not Allowed" domain="[('negative_stock_not_allowed', '=', True)]"/>
+            </filter>
+        </field>
+    </record>
+</odoo>

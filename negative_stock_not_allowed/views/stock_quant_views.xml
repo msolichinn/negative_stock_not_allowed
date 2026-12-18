@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="stock_quant_view_list_negative" model="ir.ui.view">
+        <field name="name">stock.quant.list.negative</field>
+        <field name="model">stock.quant</field>
+        <field name="priority">100</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" delete="0">
+                <field name="product_id"/>
+                <field name="product_categ_id" optional="show"/>
+                <field name="location_id"/>
+                <field name="lot_id" groups="stock.group_production_lot" optional="show"/>
+                <field name="package_id" groups="stock.group_tracking_lot" optional="show"/>
+                <field name="owner_id" groups="stock.group_tracking_owner" optional="show"/>
+                <field name="quantity" string="On Hand" decoration-danger="quantity &lt; 0"/>
+                <field name="product_uom_id" groups="uom.group_uom"/>
+                <field name="company_id" groups="base.group_multi_company" optional="show"/>
+                <button name="action_view_stock_moves" string="History" type="object" icon="fa-history"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="stock_quant_action_negative" model="ir.actions.act_window">
+        <field name="name">Negative Stock</field>
+        <field name="res_model">stock.quant</field>
+        <field name="view_mode">list</field>
+        <field name="view_id" ref="stock_quant_view_list_negative"/>
+        <field name="search_view_id" ref="stock.quant_search_view"/>
+        <field name="domain">[('quantity', '&lt;', 0), ('location_id.usage', 'in', ('internal', 'transit'))]</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                No negative stock
+            </p>
+            <p>
+                Products with a negative quantity on hand are listed here. Count them to start from a clean inventory.
+            </p>
+        </field>
+    </record>
+
+    <menuitem id="stock_quant_menu_negative"
+        name="Negative Stock"
+        parent="stock.menu_warehouse_report"
+        action="stock_quant_action_negative"
+        groups="stock.group_stock_manager"
+        sequence="240"/>
+</odoo>

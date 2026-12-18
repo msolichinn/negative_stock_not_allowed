@@ -1,0 +1,130 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* negative_stock_not_allowed
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 14:57+0000\n"
+"PO-Revision-Date: 2026-12-16 14:57+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: negative_stock_not_allowed
+#. odoo-python
+#: code:addons/negative_stock_not_allowed/models/stock_quant.py:0
+msgid ""
+"- %(product)s (%(place)s)\n"
+"  Needed: %(needed)s, on hand: %(on_hand)s, missing: %(missing)s %(uom)s"
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#: model:ir.model.fields,field_description:negative_stock_not_allowed.field_stock_location__display_name
+#: model:ir.model.fields,field_description:negative_stock_not_allowed.field_stock_move__display_name
+#: model:ir.model.fields,field_description:negative_stock_not_allowed.field_stock_move_line__display_name
+#: model:ir.model.fields,field_description:negative_stock_not_allowed.field_stock_quant__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#: model_terms:ir.ui.view,arch_db:negative_stock_not_allowed.stock_quant_view_list_negative
+msgid "History"
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#: model:ir.model.fields,field_description:negative_stock_not_allowed.field_stock_location__id
+#: model:ir.model.fields,field_description:negative_stock_not_allowed.field_stock_move__id
+#: model:ir.model.fields,field_description:negative_stock_not_allowed.field_stock_move_line__id
+#: model:ir.model.fields,field_description:negative_stock_not_allowed.field_stock_quant__id
+msgid "ID"
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#: model:ir.model,name:negative_stock_not_allowed.model_stock_location
+msgid "Inventory Locations"
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#. odoo-python
+#: code:addons/negative_stock_not_allowed/models/stock_quant.py:0
+msgid "Lot/Serial: %s"
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#: model:ir.actions.act_window,name:negative_stock_not_allowed.stock_quant_action_negative
+#: model:ir.ui.menu,name:negative_stock_not_allowed.stock_quant_menu_negative
+msgid "Negative Stock"
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#: model:ir.model.fields,field_description:negative_stock_not_allowed.field_stock_location__negative_stock_not_allowed
+#: model_terms:ir.ui.view,arch_db:negative_stock_not_allowed.stock_location_view_search
+msgid "Negative Stock Not Allowed"
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#. odoo-python
+#: code:addons/negative_stock_not_allowed/models/stock_quant.py:0
+msgid ""
+"Negative stock is not allowed. There is not enough quantity on hand for:\n"
+"\n"
+"%(lines)s\n"
+"\n"
+"Receive or count the missing stock, or reduce the quantity."
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#: model_terms:ir.actions.act_window,help:negative_stock_not_allowed.stock_quant_action_negative
+msgid "No negative stock"
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#: model_terms:ir.ui.view,arch_db:negative_stock_not_allowed.stock_quant_view_list_negative
+msgid "On Hand"
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#. odoo-python
+#: code:addons/negative_stock_not_allowed/models/stock_quant.py:0
+msgid "Owner: %s"
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#. odoo-python
+#: code:addons/negative_stock_not_allowed/models/stock_quant.py:0
+msgid "Package: %s"
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#: model:ir.model,name:negative_stock_not_allowed.model_stock_move_line
+msgid "Product Moves (Stock Move Line)"
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#: model_terms:ir.actions.act_window,help:negative_stock_not_allowed.stock_quant_action_negative
+msgid ""
+"Products with a negative quantity on hand are listed here. Count them to "
+"start from a clean inventory."
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#: model:ir.model,name:negative_stock_not_allowed.model_stock_quant
+msgid "Quants"
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#: model:ir.model.fields,help:negative_stock_not_allowed.field_stock_location__negative_stock_not_allowed
+msgid ""
+"Refuse any stock operation that would leave a negative quantity on hand in this location.\n"
+"Changing this option also changes it on the sub-locations, where it can then be adjusted."
+msgstr ""
+
+#. module: negative_stock_not_allowed
+#: model:ir.model,name:negative_stock_not_allowed.model_stock_move
+msgid "Stock Move"
+msgstr ""
